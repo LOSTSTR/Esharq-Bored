@@ -1,14 +1,4 @@
 {
-    "1098303427009843342": {
-        "live": {
-            "image": "https://github.com/LOSTSTR/Esharq-Bored/releases/download/badge-store/1098303427009843342-1786232209140.png",
-            "tooltip": "متبرّع إشراق · Esharq Donor",
-            "effect": "pulse",
-            "assetId": 506879947,
-            "approvedAt": "2026-08-08T23:36:49.654Z"
-        },
-        "updatedAt": "2026-08-08T23:36:49.654Z"
-    },
     "850239065495306240": {
         "live": {
             "image": "https://github.com/LOSTSTR/Esharq-Bored/releases/download/badge-store/850239065495306240-1786046140943.jpg",
@@ -17,6 +7,6 @@
             "assetId": 504203954,
             "approvedAt": "2026-08-06T19:55:41.521Z"
         },
-        "updatedAt": "2026-08-06T19:55:41.521Z"
+        "updatedAt": "2026-12-25T03:32:50.855Z"
     }
 }
